@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "raizotron-root-analyzer"
+version = "1.0.0rc1"
+description = "RAIZOTRON-COLPOS Root Analyzer: RF, experimental E02, digital phenotypes and Centerline RC2; CP131 documentation candidate based on frozen V04"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+license = { text = "Proprietary - rights clearance pending; see LICENSE_PENDING.md" }
+authors = [{ name = "Juan Espinosa González" }]
+keywords = ["root phenotyping", "rhizotron", "random forest", "image segmentation", "maize"]
+# Exact versions of the RC5 observed runtime. The hash-locked, transitive set is in
+# requirements/requirements-lock-linux-x86_64-cp313.txt.
+dependencies = [
+  "numpy==2.3.5",
+  "scipy==1.17.0",
+  "scikit-learn==1.8.0",
+  "scikit-image==0.26.0",
+  "opencv-python==4.13.0.92",
+  "Pillow==12.3.0",
+  "pandas==2.2.3",
+  "joblib==1.5.3",
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.0.2"]
+
+[project.scripts]
+raizotron = "raizotron.cli:main"
+raizotron-experimental = "raizotron.experimental.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+raizotron = ["reference_data/*.csv", "reference_data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+  "evidence: needs the frozen evidence files (set RAIZOTRON_EVIDENCE_DIR); skipped otherwise",
+  "slow: full-resolution Centerline on ten chambers (minutes)",
+]

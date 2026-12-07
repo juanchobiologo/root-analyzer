@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite it as below. Release candidate under review; software developed by Juan Espinosa González. License and distribution rights remain subject to confirmation.
+type: software
+title: "RAIZOTRON-COLPOS Root Analyzer"
+version: "1.0.0rc1"
+abstract: >-
+  Rhizotron root-signal phenotyping from rectified RGB images: Random Forest
+  V4.0B (STEP51B reconstruction) pixel segmentation over 14 colour, texture and
+  Frangi features; STEP36 0-80 cm nominal region of interest; digital depth
+  phenotype; and Centerline RC2 2-D trajectory length. Includes an isolated experimental CP131 E02 Extra Trees inference and post-processing workflow at 35.5 cm.
+authors:
+  - given-names: "Juan"
+    family-names: "Espinosa González"
+keywords:
+  - root phenotyping
+  - rhizotron
+  - random forest
+  - image segmentation
+  - maize
+  - root system architecture

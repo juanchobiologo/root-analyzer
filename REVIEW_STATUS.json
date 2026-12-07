@@ -1,0 +1,56 @@
+{
+  "status": "GO_TECHNICAL_REVIEW_NO_GO_PUBLICATION_UNTIL_RIGHTS_CONFIRMED",
+  "basis_V04_sha256": "9134416b7ea7430c1c71deac076b3116f1604a4a7a80be4e588d407d7481651b",
+  "baseline_V05_zip_sha256": "fa5950874ce5070f5257c09824b3a9082f166a66767e8c95f58516662e9d356c",
+  "implementation_modules_total": 20,
+  "implementation_modules_byte_exact": 16,
+  "administrative_or_reference_interface_modules_changed": 4,
+  "sensitive_reference_tables_excluded": 11,
+  "changes": [
+    {
+      "path": "src/raizotron/roi.py",
+      "v05_sha256": "ed3db032ca755b0f1b512e66019e30be2919bec36cc5a97831cefa493b6dd84e",
+      "v06_sha256": "bb7b824707bcc14cbee6249867ea830018025024bbd7f542570bd9fdaff2ed71"
+    },
+    {
+      "path": "src/raizotron/operational.py",
+      "v05_sha256": "dad99ea4aecece12a72ddbf8a14fdc3866797339a90cebeafad4b885e41ad0e2",
+      "v06_sha256": "f656ffe936555d2258bac8785e6fc6d97026817fd31d6c1abfc9f88235807ba5"
+    },
+    {
+      "path": "configs/operational_v03.json",
+      "v05_sha256": "96dad6f6f327e7f61479cf0a9b0250c7b063edc9976e48aa0aff64646475ba75",
+      "v06_sha256": "a41760063717c6e2ef780272c631dcb723cb716bcbb7e6a806a0d612420b9283"
+    },
+    {
+      "path": "src/raizotron/experimental/geometry_35p5.py",
+      "v05_sha256": "157510e2f98ef6a4326e79a0ccaf351934f88efbcb0ab5052fa740dbdb7759f4",
+      "v06_sha256": "8245862e13fca6982cd9340a1e61f428ef8ce0b1e9878980074fe77546872a2d"
+    },
+    {
+      "path": "src/raizotron/reference.py",
+      "v05_sha256": "41f9300ae99dd56c74096873fa368a0a664a1ff152b800741a8414c546c4a480",
+      "v06_sha256": "7f126c7b2d4ad6d96fc48f705997959276ee65c03e6a8e1a66c8629893da2f63"
+    }
+  ],
+  "validation": {
+    "private_regression_suite_passed": 96,
+    "private_regression_suite_deselected": 32,
+    "synthetic_public_tests_passed_source": 4,
+    "synthetic_public_tests_passed_installed_wheel": 4,
+    "wheel_built": true,
+    "wheel_sha256": "6fc36b6d96459bf21a212cb2433ec6db349628912bb56d32d3c91c535eb86b26",
+    "runtime": "CPython 3.13.5 Linux x86_64 with hash-verified dependency locks; supplementary check, not a new reference-environment closure"
+  },
+  "model_training": false,
+  "public_release": false,
+  "software_developer": "Juan Espinosa González",
+  "github_account": "juanchobiologo",
+  "license_status": "PENDING_RIGHTS_AND_LICENSE_CONFIRMATION",
+  "publication_status": "NOT_PUBLIC",
+  "metadata_only_updates": [
+    "README.md",
+    "CITATION.cff",
+    "pyproject.toml"
+  ]
+}
