@@ -1,0 +1,16 @@
+{
+  "_status": "CANONICAL_ESTIMATOR_WITH_DECLARED_LIMITS",
+  "_source": "13_PASO33_ORIGINAL.py (2570970d), 14_BACKEND_COMPACTO_V1.py (38a4f5bc), centerline_graph_explicit.py (1954d40a)",
+  "band_cm": 10,
+  "n_bands": 8,
+  "last_band": "ends at mask bottom",
+  "skeletonize": "skimage.morphology.skeletonize per band",
+  "rdp_epsilon_px": 0.75,
+  "graph_variants": [
+    "paso33_bridge_exclusion",
+    "step44d_all8_reconstruction"
+  ],
+  "default_variant": null,
+  "acceptance_rc2": "abs(relative error vs STEP36) <= 0.02 % per chamber (PRE_REGISTERED_CRITERIA.json)",
+  "limits": "2-D model trajectory, not anatomical length; STEP49D MAPE 70.634 % on six dense Fiji tiles; all8 is a reconstruction, not the original STEP36 executable"
+}
