@@ -1,0 +1,75 @@
+{
+  "_status": "CANONICAL",
+  "_source": "rc1_run_one_reference.py (f893369c), historical_v40b_features.py (b1b2fe15), root_analyzer_rc4.py (db26f5b6), root_analyzer_rc3.py (4f0d9470)",
+  "model": {
+    "filename": "V4_0B_RECONSTRUCTED_NOT_CANONICAL.joblib",
+    "sha256": "ea7cbf69551fa89f4a4f8307c4263ed8ac1a4c4575dd735b00fa4c75173065a1",
+    "n_features": 14,
+    "provenance": "STEP51B reconstructed RF; original serialized estimator not recovered; 10/10 frozen probability maps reproduced pixel-exact (STEP51B, 2026-10-27; RC5 R01 2026-11-21)"
+  },
+  "features": {
+    "names": [
+      "R",
+      "G",
+      "B",
+      "gray",
+      "L",
+      "a",
+      "b_lab",
+      "H",
+      "S",
+      "V",
+      "gradient",
+      "std1",
+      "std3",
+      "frangi"
+    ],
+    "std1": {
+      "factor": 0.1,
+      "min_kernel": 3
+    },
+    "std3": {
+      "factor": 0.3,
+      "min_kernel": 5
+    },
+    "frangi": {
+      "sigmas_mm": [
+        0.15,
+        0.3,
+        0.6,
+        1.0
+      ],
+      "min_sigma_px": 0.5,
+      "black_ridges": false
+    },
+    "rows_per_batch": 120
+  },
+  "probability": {
+    "u16_scale": 65535,
+    "quantization": "trunc(clip(p*65535,0,65535))",
+    "rc1_threshold_float": 0.5
+  },
+  "final_roi_step36": {
+    "depth_cm": 80,
+    "rows": "round(80*ppcm)",
+    "u16_threshold": 32768
+  },
+  "phenotype_rc3": {
+    "strata_bounds_cm": [
+      0,
+      30,
+      60
+    ],
+    "depth_coordinate": "(row+0.5)/ppcm, nominal image plane",
+    "D50": "searchsorted(cumsum,0.5n)",
+    "D95": "searchsorted(cumsum,0.95n)"
+  },
+  "calibration_ppcm": {
+    "R01": 44.17619047619047,
+    "R02": 43.394047619047605,
+    "R03": 44.2845238095238,
+    "R04": 45.22857142857142,
+    "R05": 42.35595238095237
+  },
+  "calibration_source": "17_REFERENCIA_CALIBRACION.csv (8 red decimal marks per replicate)"
+}

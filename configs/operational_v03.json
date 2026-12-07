@@ -1,0 +1,32 @@
+{
+  "_status": "OPERATIONAL_GATES",
+  "_source": "root_analyzer_operativo_v03.py (c7b5d927)",
+  "modes": [
+    "NOMINAL_80CM",
+    "EXPLORATORY_RELATIVE"
+  ],
+  "scale_range_ppcm": [
+    5.0,
+    500.0
+  ],
+  "required_human_confirmations": [
+    "scale_plane_reviewed",
+    "rectification_reviewed",
+    "qc_approved"
+  ],
+  "nominal_80cm_extra": [
+    "origin_reviewed"
+  ],
+  "exploratory_centerline_allowed": false,
+  "qc_overlay_bgr": [
+    180,
+    20,
+    215
+  ],
+  "qc_overlay_alpha": 0.45,
+  "frozen_reference_R01": {
+    "rgb_sha256": "24ea8c38624e4d1728e351275c0ca044e585ff5ef5ba6ebe9b9ab7cdafa235c2",
+    "probability_sha256": "b208c1ff248c02a8708a4cc6b092392c9a7c5003c68fde247eed3dbb4aae6d5e",
+    "final_mask_sha256": "0f3b42514d38aea04a9dcc21f230bcbfebc1b7b464719e6aa5e0bf001873ea8f"
+  }
+}

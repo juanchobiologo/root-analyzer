@@ -1,0 +1,28 @@
+{
+  "_status": "EXPERIMENTAL_NOT_CANONICAL_NO_GO_FOR_REPLACEMENT",
+  "_source": "CP118 run.py (71fc07ab) / run_bridge.py (cba5eb27); CP108 TEN_CAMERAS.csv; V42 E02 verdict",
+  "nominal_width_cm": 35.5,
+  "domain_cm": [
+    0,
+    80
+  ],
+  "inputs": "frozen CP108 E02_MASK.png (6 new_inference + 4 archived)",
+  "masks_archive": {
+    "name": "V20_B03_CLAUDE_AUDIT_PART2_MASKS.zip",
+    "sha256": "bd2c742964fbfd8f2626fcd2239c58510a1e6fea55e52660d27bef810f90d31b"
+  },
+  "thresholds_by_pair_reported": {
+    "R01": 0.275,
+    "R02": 0.225,
+    "R03": 0.2,
+    "R04": 0.275,
+    "R05": 0.25
+  },
+  "length_m": "length_px / ppcm / 100, summed over 8 bands (pandas groupby sum)",
+  "not_included": [
+    "Serialized RF model (separately controlled artifact)",
+    "Extra Trees models (E01 EXTRATREES_HOLDOUT_*.joblib; separately controlled artifacts)",
+    "Authorized original photographs and evidence archives"
+  ],
+  "_implementation_status": "V04 includes scoped R01–R03 geometry recovery, CP131 RF and experimental E02 inference; other chambers rely on verified archived inputs and outputs. See docs/SCIENTIFIC_METHOD.md."
+}
