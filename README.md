@@ -2,7 +2,7 @@
 
 Scientific software for two-dimensional digital root phenotyping in soil-grown plants imaged through a dual-chamber rhizotron observation plane.
 
-**Documentation candidate:** CP131, based on the frozen V04 implementation (inherited package version 1.0.0rc1). This documentation is prepared for author review; it does not establish a public release, license or DOI.
+**Scientific release candidate:** CP131, version 1.0.0rc2, derived from frozen V04. This private candidate is not a public release or a DOI-bearing deposit.
 
 ## Scientific workflow
 
@@ -14,6 +14,7 @@ flowchart TD
     B --> C["RF pixel classification"]
     C --> D["Nominal 0–80 cm domain"]
     D --> E["Experimental E02 classification"]
+    D --> F["Digital mask"]
     E --> F["Digital mask"]
     F --> G["Occupancy, D50 and D95"]
     F --> H["Centerline RC2 ALL8"]
@@ -25,11 +26,11 @@ For the experimental dataset, six chambers were processed from recovered geometr
 
 - [Scientific algorithm and computational verification](docs/SCIENTIFIC_METHOD.md): geometry, feature vectors, inference, projected length and scope.
 - The implementation is the existing V04 software, not a newly trained algorithm. No training or mutation of frozen scientific sources is required to use the documented inference route.
-- The V04 source tree includes `src/raizotron`, `src/raizotron/experimental`, `configs`, `requirements`, `tests`, `tools` and reference documentation.
+- This distribution includes `src/raizotron`, `src/raizotron/experimental`, `configs`, `requirements`, `tests` and scientific documentation. Archived verification tools, source snapshots, reference tables, models and images remain in the private evidence collection. See [model and evidence availability](docs/MODEL_AVAILABILITY.md).
 
 ## Installation and reproducibility
 
-The original package provides a hashed dependency lock for Linux x86_64, CPython 3.13.18. Use the appropriate verified platform and authorized inputs; the lock is not a guarantee of equivalent results on another architecture.
+The original package provides hash-locked runtime and test dependencies for Linux x86_64, CPython 3.13. The original reference lock was verified with CPython 3.13.18; the private software derivative was additionally tested with 3.13.5. The lock does not establish numerical equivalence on arbitrary platforms.
 
 ```bash
 python3.13 -m venv .venv
@@ -38,7 +39,7 @@ python3.13 -m venv .venv
 .venv/bin/python -m pip install --no-deps .
 ```
 
-These commands are intended for an authorized copy of the implementation tree. A distribution build and its build dependencies still require a release-specific verification. The serialized model files and image evidence are separate assets; permissions and availability must be confirmed before distribution. Load only trusted, hash-verified model files.
+These commands are intended for an authorized copy of the implementation tree. The build backend must be installed or obtained in the build environment; the runtime lock does not pin build dependencies. The serialized model files and image evidence are separate assets; permissions and availability must be confirmed before distribution. Load only trusted, hash-verified model files.
 
 ## Interpretation and citation
 
@@ -63,10 +64,11 @@ python -m raizotron.experimental.cp108_cli e02 --rgb rectified_35p5.png --rf-mas
 raizotron phenotype --mask results_R01_T1/E02_MASK.png --ppcm 44.17619047619047 --out phenotype_R01_T1 --centerline step44d_all8_reconstruction
 ```
 
-The scale shown is specific to the documented R01 pair, not a general calibration or a recommended value for new images. For other cameras use the verified scale. Archived source data and serialized models are not provided in this review tree.
+The scale shown is specific to the documented R01 pair, not a general calibration or a recommended value for new images. For other cameras use the verified scale. Archived source data and serialized models are not included in this repository. The input paths are placeholders for separately authorized, hash-verified assets; see the availability document above. The CP131 RF route differs from the historical generic `raizotron segment` route. The latter must not be substituted for CP131.
 
 Run the synthetic contract tests without experimental evidence:
 
 ```bash
-python -m pytest tests/test_public_contract.py
+.venv/bin/python -m pip install --require-hashes -r requirements/requirements-test-lock-linux-x86_64-cp313.txt
+.venv/bin/python -m pytest tests/test_public_contract.py
 ```

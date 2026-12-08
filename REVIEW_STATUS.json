@@ -52,5 +52,25 @@
     "README.md",
     "CITATION.cff",
     "pyproject.toml"
-  ]
+  ],
+  "editorial_candidate": "1.0.0rc2",
+  "prior_verified_github_commit": "bb472a868077dfcd5b7f244b81bcf49cc008734c",
+  "editorial_changes": [
+    "CITATION.cff",
+    "README.md",
+    "REVIEW_NOTES.md",
+    "configs/centerline_rc2.json",
+    "docs/MODEL_AVAILABILITY.md",
+    "docs/SCIENTIFIC_METHOD.md",
+    "pyproject.toml",
+    "requirements/README.md",
+    "src/raizotron/__init__.py",
+    "src/raizotron/centerline.py",
+    "src/raizotron/experimental/__init__.py",
+    "src/raizotron/experimental/e02_features.py",
+    "src/raizotron/experimental/e02_inference.py",
+    "src/raizotron/features.py"
+  ],
+  "numerical_AST_equivalence": "PASS for all Python files, excluding module docstrings and explicitly identified version/release/warning constants",
+  "model_archive_metadata_sha256": "3/3 match, no public model distribution"
 }

@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "raizotron-root-analyzer"
-version = "1.0.0rc1"
-description = "RAIZOTRON-COLPOS Root Analyzer: RF, experimental E02, digital phenotypes and Centerline RC2; CP131 documentation candidate based on frozen V04"
+version = "1.0.0rc2"
+description = "RAIZOTRON-COLPOS Root Analyzer: RF, experimental E02, digital phenotypes and Centerline RC2; CP131 scientific release candidate derived from frozen V04"
 readme = "README.md"
 requires-python = ">=3.13,<3.14"
 license = { text = "Proprietary - rights clearance pending; see LICENSE_PENDING.md" }

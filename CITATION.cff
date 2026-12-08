@@ -3,7 +3,8 @@ message: >-
   If you use this software, please cite it as below. Release candidate under review; software developed by Juan Espinosa González. License and distribution rights remain subject to confirmation.
 type: software
 title: "RAIZOTRON-COLPOS Root Analyzer"
-version: "1.0.0rc1"
+version: "1.0.0rc2"
+repository-code: "https://github.com/juanchobiologo/root-analyzer"
 abstract: >-
   Rhizotron root-signal phenotyping from rectified RGB images: Random Forest
   V4.0B (STEP51B reconstruction) pixel segmentation over 14 colour, texture and
