@@ -1,6 +1,6 @@
 """Centerline RC2: banded skeleton -> pixel graph -> traced branches -> RDP -> polyline length.
 
-Provenance (all preserved byte-for-byte in ``frozen_sources/``):
+Provenance (all preserved byte-for-byte in the private frozen-source collection):
   * ``13_PASO33_ORIGINAL.py`` (PASO 33, cell 133): ``perpendicular_distance``, ``rdp``,
     ``euclidean_polyline_length``.
   * ``14_BACKEND_COMPACTO_V1.py``: compact 8-bit adjacency traversal ``compact_v3_length_px``.
@@ -27,7 +27,7 @@ OPPOSITE = (1, 0, 3, 2, 7, 6, 5, 4)
 BIT_COUNTS = np.array([int(i).bit_count() for i in range(256)], dtype=np.uint8)
 
 WARNING = ("Model-derived trajectory, NOT anatomical root length. PASO33 differs from all8; "
-           "STEP49D MAPE 70.634% on six dense Fiji tiles.")
+           "CP131 local benchmark results are documented in docs/SCIENTIFIC_METHOD.md.")
 
 
 # --- PASO 33 geometry ----------------------------------------------------------

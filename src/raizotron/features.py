@@ -3,11 +3,11 @@
 Provenance: PASO 30B of the Colab notebook RAIZOTRON_VISION_PQ2 (cell index 128,
 0-based), recovered verbatim as ``historical_v40b_features.py``
 (SHA-256 b1b2fe159d1fbff467a37536feda51e913e3044bec3e456dc42f3e5e0f11019e,
-preserved in ``frozen_sources/rc4_code/``).
+preserved in the private frozen-source collection).
 
 This module is a layout-only refactoring of that file: the same operations are
 applied in the same order, with the same dtypes and casts. Bitwise identity with
-the frozen source is asserted by ``tests/equivalence/test_features_bitwise.py``.
+the frozen source was checked in the archived private regression suite.
 """
 
 import cv2
