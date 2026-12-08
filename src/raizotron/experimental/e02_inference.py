@@ -2,7 +2,7 @@
 
 Refactored from CP108 ``run_inference.py::process`` (SHA-256 4375a6cf...). This is NOT
 the canonical RF chain of ``raizotron.pipeline``; the differences are explicit here and
-in docs/E02_CLOSURE_REPORT.md:
+in docs/SCIENTIFIC_METHOD.md:
 
 * input: RGB re-rectified at 35.5 cm from the raw photograph (``geometry_35p5``);
 * RF probability quantised from float64 p (``rf_probability_cp108``); the canonical

@@ -1,9 +1,9 @@
 """EXPERIMENTAL analyses. Not part of the canonical RF V4.0B chain.
 
-E02 (ExtraTrees second stage over RF V4.0B) was evaluated as NO_GO_FOR_REPLACEMENT
-(V42 E02 verdict; CP131 paragraph 129). This subpackage only post-processes the
-frozen CP108 E02 masks (35.5 cm nominal width); it performs no E02 inference.
-Canonical modules must never import from here (enforced by tests/unit/test_isolation.py).
+E02 (Extra Trees second stage over RF V4.0B) remains experimental. The CP131
+35.5 cm route includes frozen-model inference and post-processing of both
+newly inferred and archived masks. It does not retrain RF or E02. The generic
+historical RF chain is separate. See docs/SCIENTIFIC_METHOD.md.
 """
 
 EXPERIMENTAL_STATUS = "EXPERIMENTAL_NOT_CANONICAL_NO_GO_FOR_REPLACEMENT"

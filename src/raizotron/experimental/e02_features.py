@@ -2,12 +2,11 @@
 
 Provenance: functions ``feat`` and ``region`` of ``RAIZOTRON_V42_E01.py`` (SHA-256
 8957973c..., inside RAIZOTRON_V42_E01_EVIDENCIA.zip 1cd5eb19...), which CP108
-``run_inference.py`` extracts by AST and executes. Preserved byte-for-byte in
-``frozen_sources/cp108_e02/RAIZOTRON_V42_E01.py``.
+``run_inference.py`` extracts by AST and executes. The original source is preserved in the private evidence collection.
 
 Layout-only refactoring: same OpenCV calls, kernel sizes, sigmas, constants,
 operation order and float32 dtype. Bitwise identity with the AST-extracted original
-is asserted by ``tests/experimental/test_e02_cp108.py``. EXPERIMENTAL, not canonical.
+was checked in the archived private regression suite. EXPERIMENTAL, not canonical.
 """
 
 import cv2
