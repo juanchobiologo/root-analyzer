@@ -1,9 +1,10 @@
 cff-version: 1.2.0
 message: >-
-  If you use this software, please cite it as below. Release candidate under review; software developed by Juan Espinosa González. License and distribution rights remain subject to confirmation.
+  If you use this software, please cite it as below. Scientific source release developed by Juan Espinosa González; please cite the version used.
 type: software
 title: "RAIZOTRON-COLPOS Root Analyzer"
-version: "1.0.0rc2"
+version: "1.0.0"
+license: MIT
 repository-code: "https://github.com/juanchobiologo/root-analyzer"
 abstract: >-
   Rhizotron root-signal phenotyping from rectified RGB images: Random Forest

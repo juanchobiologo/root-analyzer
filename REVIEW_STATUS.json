@@ -72,5 +72,16 @@
     "src/raizotron/features.py"
   ],
   "numerical_AST_equivalence": "PASS for all Python files, excluding module docstrings and explicitly identified version/release/warning constants",
-  "model_archive_metadata_sha256": "3/3 match, no public model distribution"
+  "model_archive_metadata_sha256": "3/3 match, no public model distribution",
+  "record_scope": "Historical V07 technical review; fields below predate version 1.0.0. See source_release_1_0_0 for the approved license and access policy.",
+  "source_release_1_0_0": {
+    "version": "1.0.0",
+    "basis_commit": "88fe1397b59746c897382e83e15f78a293cce35a",
+    "license": "MIT",
+    "license_scope": "source code only; excluding separate models, data, images and third-party assets",
+    "research_asset_access": "reasonable request to corresponding author, subject to applicable permissions",
+    "numerical_change": false,
+    "retrained": false,
+    "public_visibility": "not asserted by this file; verify repository and release status"
+  }
 }

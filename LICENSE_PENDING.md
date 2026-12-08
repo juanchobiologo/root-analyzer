@@ -1,3 +1,3 @@
-# License pending
+# Historical license status
 
-This private review candidate grants no license for public use or redistribution. Rights, software authorship, institutional approval and licenses for code, models and research data must be confirmed independently before publication. No license, tag or DOI is implied.
+The private review candidate V07 had no distribution license. The author subsequently selected MIT for the source code in version 1.0.0. See [LICENSE](LICENSE). Separate research models, images, data and third-party materials remain outside this license.

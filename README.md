@@ -2,7 +2,7 @@
 
 Scientific software for two-dimensional digital root phenotyping in soil-grown plants imaged through a dual-chamber rhizotron observation plane.
 
-**Scientific release candidate:** CP131, version 1.0.0rc2, derived from frozen V04. This private candidate is not a public release or a DOI-bearing deposit.
+**Scientific source distribution:** CP131, version 1.0.0, derived from frozen V04. This version identifies the code and documentation; it does not imply a DOI or public availability of research assets.
 
 ## Scientific workflow
 
@@ -30,7 +30,7 @@ For the experimental dataset, six chambers were processed from recovered geometr
 
 ## Installation and reproducibility
 
-The original package provides hash-locked runtime and test dependencies for Linux x86_64, CPython 3.13. The original reference lock was verified with CPython 3.13.18; the private software derivative was additionally tested with 3.13.5. The lock does not establish numerical equivalence on arbitrary platforms.
+The original package provides hash-locked runtime and test dependencies for Linux x86_64, CPython 3.13. The original reference lock was verified with CPython 3.13.18; the earlier software derivative was additionally tested with 3.13.5. The lock does not establish numerical equivalence on arbitrary platforms.
 
 ```bash
 python3.13 -m venv .venv
@@ -39,17 +39,17 @@ python3.13 -m venv .venv
 .venv/bin/python -m pip install --no-deps .
 ```
 
-These commands are intended for an authorized copy of the implementation tree. The build backend must be installed or obtained in the build environment; the runtime lock does not pin build dependencies. The serialized model files and image evidence are separate assets; permissions and availability must be confirmed before distribution. Load only trusted, hash-verified model files.
+These commands are intended for the source distribution under the MIT license. The build backend must be installed or obtained in the build environment; the runtime lock does not pin build dependencies. The serialized model files and image evidence are separate assets and are available upon reasonable request to the corresponding author and applicable permissions. Load only trusted, hash-verified model files.
 
 ## Interpretation and citation
 
 Root Analyzer estimates visible digital root signal and projected trajectories, not anatomical total root length or independently calibrated vertical soil depth. The evaluation is local and retrospective. The RootPainter/RhizoVision Explorer comparison is a separate descriptive benchmark, not a universal ranking of algorithms and not an external biological validation.
 
-Software developer: Juan Espinosa González (GitHub: juanchobiologo). Scientific article authorship and affiliations are recorded separately in the manuscript. License, distribution rights and public release identifier must be confirmed before public distribution.
+Software developer: Juan Espinosa González (GitHub: juanchobiologo). Scientific article authorship and affiliations are recorded separately in the manuscript. The source code is licensed under MIT (see LICENSE). The license does not cover separately held model files, research data, images, or third-party assets.
 
 ### Authorized archived evidence
 
-The public-review tree excludes historical reference tables and experimental assets. The original private distribution is preserved. Reference-only commands require an authorized evidence directory via RAIZOTRON_DATA_DIR. The nominal 35.5-cm CP131 inference routes require the authorized RGB/reference and model artifacts described in the scientific method.
+The source distribution excludes historical reference tables and experimental assets. The original private distribution is preserved. Reference-only commands require an authorized evidence directory via RAIZOTRON_DATA_DIR. The nominal 35.5-cm CP131 inference routes require the authorized RGB/reference and model artifacts described in the scientific method.
 
 For the reviewed neutral batch interface, the nominal mode is NOMINAL_80CM; the exploratory mode is EXPLORATORY_RELATIVE. These are administrative interface labels, not model changes. The original interface remains in the private V05 candidate.
 
