@@ -1,6 +1,6 @@
 # Root Analyzer: scientific description of the CP131 algorithm
 
-**RAIZOTRON-COLPOS — scientific release candidate 1.0.0rc2, derived from frozen V04.** This document specifies the computation reported in the Agronomy manuscript and separates that computation from software regression tests and the supplementary external-tool comparison.
+**RAIZOTRON-COLPOS — scientific release 1.0.0, derived from frozen V04.** This document specifies the computation reported in the Agronomy manuscript and separates that computation from software regression tests and the supplementary external-tool comparison.
 
 ## 1. Scope, inputs and outputs
 
