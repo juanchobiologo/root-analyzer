@@ -12,5 +12,5 @@
   ],
   "default_variant": null,
   "acceptance_rc2": "abs(relative error vs STEP36) <= 0.02 % per chamber (PRE_REGISTERED_CRITERIA.json)",
-  "limits": "2-D model trajectory, not anatomical length; STEP49D MAPE 70.634 % on six dense Fiji tiles; all8 is a reconstruction, not the original STEP36 executable"
+  "limits": "2-D model trajectory, not anatomical length; CP131 local comparison is documented in docs/SCIENTIFIC_METHOD.md; all8 is a reconstruction, not the original STEP36 executable"
 }
