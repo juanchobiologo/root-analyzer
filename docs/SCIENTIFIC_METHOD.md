@@ -1,6 +1,6 @@
 # Root Analyzer: scientific description of the CP131 algorithm
 
-**RAIZOTRON-COLPOS — documentation candidate based on frozen V04.** This document specifies the computation reported in the Agronomy manuscript and separates that computation from software regression tests and the supplementary external-tool comparison.
+**RAIZOTRON-COLPOS — scientific release candidate 1.0.0rc2, derived from frozen V04.** This document specifies the computation reported in the Agronomy manuscript and separates that computation from software regression tests and the supplementary external-tool comparison.
 
 ## 1. Scope, inputs and outputs
 
@@ -81,7 +81,7 @@ The analysis mask is divided into eight independent nominal 10-cm bands with rou
 
 Paths are traced from structural nodes (degree different from 2) and remaining closed loops, marking each undirected edge as visited in both directions. Path polylines are simplified with Ramer–Douglas–Peucker epsilon = 0.75 px. Length is the sum of Euclidean distances between consecutive simplified vertices. For each chamber, sum the band lengths in pixels divided by s and 100 to obtain meters. ALL8 is a verified reconstruction compatible with the archived reference behavior, not a claim of executable identity.
 
-The primary article length uses E02–ALL8. This estimator does not recover occluded roots or independently identify anatomical root axes; band boundaries and skeleton topology are part of the method. Graph traversal order is preserved by the implementation; equivalence across arbitrary runtimes must not be presumed.
+The primary article length uses E02–ALL8. The historical generic RF path is maintained for provenance; its prior benchmark values are not CP131 results. This estimator does not recover occluded roots or independently identify anatomical root axes; band boundaries and skeleton topology are part of the method. Graph traversal order is preserved by the implementation; equivalence across arbitrary runtimes must not be presumed.
 
 Implementation: `centerline.py`, `experimental/e02.py`, `configs/centerline_rc2.json`.
 
